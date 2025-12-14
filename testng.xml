@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="QA Suite" verbose="1" parallel="none">
+
+    <!-- Authentication related tests -->
+    <test name="Authentication Tests">
+        <classes>
+            <class name="com.qabrains.tests.RegistrationTest"/>
+            <class name="com.qabrains.tests.LoginTest"/>
+            <class name="com.qabrains.tests.RegistrationAndLoginFlowTest"/>
+            <class name="com.qabrains.tests.ForgotPasswordTest"/>
+        </classes>
+    </test>
+
+    <!-- Form submission tests -->
+    <test name="Form Submission Tests">
+        <classes>
+            <class name="com.qabrains.tests.FormSubmissionTest"/>
+        </classes> 
+    </test>
+
+    <!-- Drag and drop tests -->
+    <test name="Drag and Drop Tests">
+        <classes>
+            <class name="com.qabrains.tests.DragDropTest"/>
+        </classes>
+    </test>
+    
+    <!-- Ecommerce Login Test -->
+    <test name="Ecommerce Login Test">
+        <classes>
+            <class name="com.qabrains.tests.EcommerceLoginTest"/>
+        </classes>
+    </test>
+
+    <!-- Ecommerce Add To Cart Test -->
+    <test name="Ecommerce Add To Cart">
+        <classes>
+            <class name="com.qabrains.tests.EcommerceAddToCart"/>
+        </classes>
+    </test>
+
+    <!-- Ecommerce Checkout Test -->
+    <test name="Ecommerce Checkout Test">
+        <classes>
+            <class name="com.qabrains.tests.EcommerceCheckoutTest"/>
+        </classes>
+    </test>
+
+    <!-- Ecommerce Order Placement Test -->
+    <test name="Ecommerce Place Order Test">
+        <classes>
+            <class name="com.qabrains.tests.EcommercePlaceOrder"/>
+        </classes>
+    </test>
+
+</suite>
